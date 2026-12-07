@@ -117,10 +117,16 @@ Outputs: `width`, `height` (INT). Both nodes clamp out-of-range values server-si
 
 ## Install
 
+ComfyUI custom nodes load from `ComfyUI/custom_nodes/` at startup. Either clone:
+
 ```bash
-ln -s ~/.openclaw/workspace/projects/comfyui-resolution-custom ~/ComfyUI/custom_nodes/resolution-custom
-# restart ComfyUI
+git clone https://github.com/edulov71/comfyui-resolution-custom.git \
+  ~/ComfyUI/custom_nodes/comfyui-resolution-custom
 ```
+
+or download the repository as a ZIP and unpack that folder into `custom_nodes/`
+(the folder containing `__init__.py` must sit directly inside `custom_nodes/`).
+Restart ComfyUI afterwards; the pack has no dependencies beyond ComfyUI itself.
 
 Both nodes appear under `utilities`.
 
