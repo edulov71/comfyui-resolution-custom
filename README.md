@@ -117,16 +117,33 @@ Outputs: `width`, `height` (INT). Both nodes clamp out-of-range values server-si
 
 ## Install
 
-ComfyUI custom nodes load from `ComfyUI/custom_nodes/` at startup. Either clone:
+No dependencies beyond ComfyUI itself (Python stdlib only). Needs a ComfyUI release
+with V3 API node support (the 0.4+ line).
+
+**Option A: ComfyUI-Manager.** This pack is not in the Manager registry yet, so a name
+search will not find it; use the URL path: Manager menu → *Install via URL* → paste
+`https://github.com/edulov71/comfyui-resolution-custom.git` → restart ComfyUI.
+
+**Option B: Git.** From your ComfyUI root folder, wherever it lives:
 
 ```bash
-git clone https://github.com/edulov71/comfyui-resolution-custom.git \
-  ~/ComfyUI/custom_nodes/comfyui-resolution-custom
+cd ComfyUI/custom_nodes
+git clone https://github.com/edulov71/comfyui-resolution-custom.git
 ```
 
-or download the repository as a ZIP and unpack that folder into `custom_nodes/`
-(the folder containing `__init__.py` must sit directly inside `custom_nodes/`).
-Restart ComfyUI afterwards; the pack has no dependencies beyond ComfyUI itself.
+Windows portable installs: the same directory is
+`ComfyUI_windows_portable\ComfyUI\custom_nodes`.
+
+**Option C: ZIP.** Download the ZIP from this repository and unpack it into
+`custom_nodes/` so the final layout is exactly
+
+```
+ComfyUI/custom_nodes/comfyui-resolution-custom/__init__.py
+```
+
+If the extracted folder carries a suffix like `-main`, rename it.
+
+Restart ComfyUI in every case: custom nodes load at startup.
 
 Both nodes appear under `utilities`.
 
